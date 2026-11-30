@@ -10,10 +10,10 @@ Entry for [The One-Liner Room: Funniest Programmer Joke](https://make.fun) — a
 
 ## How it works
 
-`index.js` (Node.js, no external dependencies) writes that one line to `$OUTPUT_DIR/entry.txt` (default `/output`):
+`main.py` (Python 3, standard library only) writes that one line to `$OUTPUT_DIR/entry.txt` (default `/output`):
 
 ```sh
-node index.js
+python3 main.py
 ```
 
 The joke is a string constant in the program, so the output is deterministic.
